@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accommodation - FSE 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .dropdown-menu { transition: opacity 0.3s ease-out, transform 0.3s ease-out; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="unnamed.png" alt="FSE 2026 Logo" class="h-8 w-8 rounded-md" onerror="this.onerror=null;this.src='https://placehold.co/40x40/6366f1/ffffff?text=FSE';">
+                <span class="text-2xl font-bold text-gray-800">FSE 2026</span>
+            </a>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-4 items-center">
+                <a href="index.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Home</a>
+                <a href="speakers.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Speakers</a>
+                <a href="schedule.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Program Schedule</a>
+                <a href="booklet.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">FSE Booklet</a>
+                <a href="registration.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Registration</a>
+                <a href="sponsors.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Sponsors</a>
+                <a href="how-to-reach.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">How to Reach</a>
+                <a href="gallery.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Gallery</a>
+                <div class="relative">
+                    <button id="info-button" class="text-indigo-600 font-semibold px-2 py-1 flex items-center">Other Information<svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></button>
+                    <div id="info-menu" class="hidden absolute right-0 mt-2 w-48 bg-white rounded-md shadow-lg z-20 dropdown-menu"><a href="accommodation.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Accommodation</a><a href="contact.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Contact</a></div>
+                </div>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-800"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html" class="block text-gray-600 hover:text-indigo-600 py-2">Home</a>
+            <a href="speakers.html" class="block text-gray-600 hover:text-indigo-600 py-2">Speakers</a>
+            <a href="schedule.html" class="block text-gray-600 hover:text-indigo-600 py-2">Program Schedule</a>
+            <a href="booklet.html" class="block text-gray-600 hover:text-indigo-600 py-2">FSE Booklet</a>
+            <a href="registration.html" class="block text-gray-600 hover:text-indigo-600 py-2">Registration</a>
+            <a href="sponsors.html" class="block text-gray-600 hover:text-indigo-600 py-2">Sponsors</a>
+            <a href="how-to-reach.html" class="block text-gray-600 hover:text-indigo-600 py-2">How to Reach</a>
+            <a href="gallery.html" class="block text-gray-600 hover:text-indigo-600 py-2">Gallery</a>
+            <div>
+                <button id="mobile-info-button" class="w-full text-left text-indigo-600 font-semibold py-2 flex justify-between items-center">Other Information<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></button>
+                <div id="mobile-info-menu" class="hidden pl-4"><a href="accommodation.html" class="block text-gray-600 hover:text-indigo-600 py-2">Accommodation</a><a href="contact.html" class="block text-gray-600 hover:text-indigo-600 py-2">Contact</a></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-20 min-h-[60vh]">
+        <div class="text-center">
+            <h1 class="text-4xl md:text-5xl font-bold">Accommodation</h1>
+            <p class="text-gray-600 mt-4 max-w-3xl mx-auto">Information regarding accommodation options for attendees of FSE 2026 will be made available here.</p>
+        </div>
+        <!-- Accommodation content goes here -->
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">FSE 2026</h3>
+                    <p class="text-gray-400">Join us for a premier symposium on Earth, Environmental and Sustainability Sciences at IISER Thiruvananthapuram.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+                    <p class="text-gray-400">IISER Thiruvananthapuram</p>
+                    <p class="text-gray-400">Vithura, Kerala 695551, India</p>
+                    <p class="text-gray-400 mt-2">Email: abhishek23@iisertvm.ac.in</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', (e) => { e.stopPropagation(); mobileMenu.classList.toggle('hidden'); });
+            const setupDropdown = (buttonId, menuId) => {
+                const button = document.getElementById(buttonId);
+                const menu = document.getElementById(menuId);
+                if (!button || !menu) return;
+                button.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    document.querySelectorAll('.dropdown-menu').forEach(m => { if (m !== menu) m.classList.add('hidden'); });
+                    menu.classList.toggle('hidden');
+                });
+            };
+            const setupMobileDropdown = (buttonId, menuId) => {
+                 const button = document.getElementById(buttonId);
+                 const menu = document.getElementById(menuId);
+                 if (!button || !menu) return;
+                 button.addEventListener('click', (e) => { e.stopPropagation(); menu.classList.toggle('hidden'); });
+            };
+            setupDropdown('info-button', 'info-menu');
+            setupMobileDropdown('mobile-info-button', 'mobile-info-menu');
+            document.addEventListener('click', () => { document.querySelectorAll('.dropdown-menu').forEach(menu => menu.classList.add('hidden')); });
+        });
+    </script>
+</body>
+</html>
+

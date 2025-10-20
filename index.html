@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FSE 2026 - Frontiers Symposium in Earth, Environmental and Sustainability Sciences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('banner.png') no-repeat center center/cover;
+        }
+        /* Simple transition for dropdowns */
+        .dropdown-menu {
+            transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="unnamed.png" alt="FSE 2026 Logo" class="h-8 w-8 rounded-md" onerror="this.onerror=null;this.src='https://placehold.co/40x40/6366f1/ffffff?text=FSE';">
+                <span class="text-2xl font-bold text-gray-800">FSE 2026</span>
+            </a>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-4 items-center">
+                <a href="index.html" class="text-indigo-600 font-semibold px-2 py-1">Home</a>
+                <a href="speakers.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Speakers</a>
+                <a href="schedule.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Program Schedule</a>
+                <a href="booklet.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">FSE Booklet</a>
+                <a href="registration.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Registration</a>
+                <a href="sponsors.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Sponsors</a>
+                <a href="how-to-reach.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">How to Reach</a>
+                <a href="gallery.html" class="text-gray-600 hover:text-indigo-600 px-2 py-1">Gallery</a>
+                 <!-- Other Info Dropdown -->
+                <div class="relative">
+                    <button id="info-button" class="text-gray-600 hover:text-indigo-600 px-2 py-1 flex items-center">
+                        Other Information
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div id="info-menu" class="hidden absolute right-0 mt-2 w-48 bg-white rounded-md shadow-lg z-20 dropdown-menu">
+                        <a href="accommodation.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Accommodation</a>
+                        <a href="contact.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-800">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html" class="block text-indigo-600 font-semibold py-2">Home</a>
+            <a href="speakers.html" class="block text-gray-600 hover:text-indigo-600 py-2">Speakers</a>
+            <a href="schedule.html" class="block text-gray-600 hover:text-indigo-600 py-2">Program Schedule</a>
+            <a href="booklet.html" class="block text-gray-600 hover:text-indigo-600 py-2">FSE Booklet</a>
+            <a href="registration.html" class="block text-gray-600 hover:text-indigo-600 py-2">Registration</a>
+            <a href="sponsors.html" class="block text-gray-600 hover:text-indigo-600 py-2">Sponsors</a>
+            <a href="how-to-reach.html" class="block text-gray-600 hover:text-indigo-600 py-2">How to Reach</a>
+            <a href="gallery.html" class="block text-gray-600 hover:text-indigo-600 py-2">Gallery</a>
+            <div>
+                <button id="mobile-info-button" class="w-full text-left text-gray-600 hover:text-indigo-600 py-2 flex justify-between items-center">
+                    Other Information
+                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="mobile-info-menu" class="hidden pl-4">
+                    <a href="accommodation.html" class="block text-gray-600 hover:text-indigo-600 py-2">Accommodation</a>
+                    <a href="contact.html" class="block text-gray-600 hover:text-indigo-600 py-2">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white h-[80vh] flex items-center">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Frontiers Symposium in<br>Earth, Environmental and Sustainability Sciences</h1>
+            <p class="text-lg md:text-xl mb-2">FSE 2026</p>
+            <p class="text-lg md:text-xl font-semibold mb-6">February 13-15, 2026 | IISER Thiruvananthapuram</p>
+        </div>
+    </section>
+
+    <!-- About the Symposium Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">About the Symposium</h2>
+                <p class="text-gray-600 mt-4 max-w-3xl mx-auto">The School of Earth, Environmental, and Sustainability Sciences (SEESS) at IISER Thiruvananthapuram conducts an annual symposium series, Frontiers Symposium in Earth, Environmental, and Sustainability Sciences (FSE), in February every year. This initiative aims to foster scientific collaboration both within the institution and with the broader scientific community. The symposium provides participants with a valuable opportunity to learn from experts, present their research, engage in meaningful discussions with leading figures, and explore the latest advancements in Earth, Environmental, and Sustainability Sciences. The third edition of the FSE is scheduled for 13-15 February 2026 at the IISER Thiruvananthapuram campus.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 border border-gray-200 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c0-3.866-3.134-7-7-7S-2 7.134-2 11c0 1.933.784 3.683 2.05 4.95L0 22l6.05-2.05C7.317 20.216 9.067 21 11 21c3.866 0 7-3.134 7-7z"></path><path d="M22 11c0-3.866-3.134-7-7-7s-7 3.134-7 7c0 1.933.784 3.683 2.05 4.95L10 22l6.05-2.05C17.317 20.216 19.067 21 21 21c3.866 0 7-3.134 7-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">PATRON</h3>
+                    <p class="text-gray-600">Prof. J. N. Moorthy<br>Director, IISER Thiruvananthapuram</p>
+                </div>
+                <div class="p-6 border border-gray-200 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">CONVENER</h3>
+                    <p class="text-gray-600">Prof. Anil Shaji<br>Head, School of EESS, IISER Thiruvananthapuram</p>
+                </div>
+                <div class="p-6 border border-gray-200 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-3-3h-1a3 3 0 00-3 3v2h5zM9 11a4 4 0 100-8 4 4 0 000 8zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Organizing Committee</h3>
+                    <p class="text-gray-600">Dr. Vishnu S. Nair<br>Dr. Fousiya A. A.<br>Dr. Subhajit Ghosh</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer Section -->
+    <section class="bg-indigo-700 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Symposium Countdown</h2>
+            <p class="text-indigo-200 mb-8">The symposium is just around the corner. Mark your calendars!</p>
+            <div id="countdown" class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto text-center text-2xl md:text-4xl font-bold">
+                <div class="bg-white text-indigo-700 p-6 rounded-lg shadow-md">
+                    <span id="days"></span>
+                    <div class="text-sm font-normal">Days</div>
+                </div>
+                <div class="bg-white text-indigo-700 p-6 rounded-lg shadow-md">
+                    <span id="hours"></span>
+                    <div class="text-sm font-normal">Hours</div>
+                </div>
+                <div class="bg-white text-indigo-700 p-6 rounded-lg shadow-md">
+                    <span id="minutes"></span>
+                    <div class="text-sm font-normal">Minutes</div>
+                </div>
+                <div class="bg-white text-indigo-700 p-6 rounded-lg shadow-md">
+                    <span id="seconds"></span>
+                    <div class="text-sm font-normal">Seconds</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">FSE 2026</h3>
+                    <p class="text-gray-400">Join us for a premier symposium on Earth, Environmental and Sustainability Sciences at IISER Thiruvananthapuram.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+                    <p class="text-gray-400">IISER Thiruvananthapuram</p>
+                    <p class="text-gray-400">Vithura, Kerala 695551, India</p>
+                    <p class="text-gray-400 mt-2">Email: abhishek23@iisertvm.ac.in</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Navigation Logic ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', (e) => {
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const setupDropdown = (buttonId, menuId) => {
+                const button = document.getElementById(buttonId);
+                const menu = document.getElementById(menuId);
+                if (!button || !menu) return;
+
+                button.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    document.querySelectorAll('.dropdown-menu').forEach(m => {
+                        if (m !== menu) m.classList.add('hidden');
+                    });
+                    menu.classList.toggle('hidden');
+                });
+            };
+            
+            const setupMobileDropdown = (buttonId, menuId) => {
+                 const button = document.getElementById(buttonId);
+                 const menu = document.getElementById(menuId);
+                 if (!button || !menu) return;
+                 button.addEventListener('click', (e) => { e.stopPropagation(); menu.classList.toggle('hidden'); });
+            };
+
+            setupDropdown('info-button', 'info-menu');
+            setupMobileDropdown('mobile-info-button', 'mobile-info-menu');
+
+            document.addEventListener('click', () => {
+                document.querySelectorAll('.dropdown-menu').forEach(menu => {
+                    menu.classList.add('hidden');
+                });
+            });
+        });
+
+        // --- Countdown Timer ---
+        const countdown = () => {
+            const countDate = new Date('February 13, 2026 00:00:00').getTime();
+            const now = new Date().getTime();
+            const gap = countDate - now;
+
+            const second = 1000;
+            const minute = second * 60;
+            const hour = minute * 60;
+            const day = hour * 24;
+
+            const textDay = Math.floor(gap / day);
+            const textHour = Math.floor((gap % day) / hour);
+            const textMinute = Math.floor((gap % hour) / minute);
+            const textSecond = Math.floor((gap % minute) / second);
+
+            document.getElementById('days').innerText = textDay > 0 ? textDay : 0;
+            document.getElementById('hours').innerText = textHour > 0 ? textHour : 0;
+            document.getElementById('minutes').innerText = textMinute > 0 ? textMinute : 0;
+            document.getElementById('seconds').innerText = textSecond > 0 ? textSecond : 0;
+        };
+
+        setInterval(countdown, 1000);
+    </script>
+</body>
+</html>
+
